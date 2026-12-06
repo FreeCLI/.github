@@ -1,4 +1,4 @@
-# openshellorg/.github
+# FreeCLI/.github
 
 Special repository for the [organization profile README](https://docs.github.com/en/organizations/collaborating-with-groups-in-organizations/customizing-your-organizations-profile) and shared brand assets.
 
@@ -8,7 +8,7 @@ Special repository for the [organization profile README](https://docs.github.com
 
 | Path | Audience |
 |------|----------|
-| [profile/README.md](profile/README.md) | Visitors on https://github.com/openshellorg |
+| [profile/README.md](profile/README.md) | Visitors on https://github.com/FreeCLI |
 | [profile/assets/](profile/assets/) | Logos for the profile README |
 | This file | Maintainers / agents (ops only) |
 
@@ -17,7 +17,7 @@ Special repository for the [organization profile README](https://docs.github.com
 | Kind of writing | Put it here | Not here |
 |-----------------|-------------|----------|
 | Minimal “not vacant” profile | `profile/README.md` (logo + short pitch + links) | Restating org Settings, focus lists, start-here inventories |
-| Philosophy / Dev-Centr / name collision | Docs ([Philosophy](https://openshellorg.github.io/open-shell-org/open-shell-org/philosophy.html)) | Profile README, news feed |
+| Philosophy / Dev-Centr / rename context | Docs ([Philosophy](https://docs.freecli.org/freecli/philosophy.html)) | Profile README, news feed |
 | Process directives for agents/coders | This file, `MEMORIES.md`, or repo `AGENTS.md` | Public news |
 | Newsworthy org milestones | [openshellorg.github.io news](https://openshellorg.github.io/news/) (`news/posts/*.adoc`) | Meta notes about where docs live |
 
