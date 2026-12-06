@@ -5,7 +5,7 @@
 ---
 
 <p align="center">
-FreeCLI is a freedesktop-style family of open specs for CLIs and shells; each spec is named <em>the FreeCLI &lt;Thing&gt;</em> (for example the FreeCLI Help Protocol, the FreeCLI Command Namespace). <a href="https://freecli.org/">freecli.org</a> · <a href="https://docs.freecli.org/">docs.freecli.org</a> · <a href="https://github.com/FreeCLI">GitHub</a>
+FreeCLI publishes a family of open specs for command-line tools and shells. Each spec is named for what it does, such as the FreeCLI Help Protocol and the FreeCLI Command Namespace, and works in the shells people already use. <a href="https://freecli.org/">freecli.org</a> · <a href="https://docs.freecli.org/">docs.freecli.org</a> · <a href="https://github.com/FreeCLI">GitHub</a>
 </p>
 
 <p align="center">
@@ -37,7 +37,7 @@ FreeCLI is a freedesktop-style family of open specs for CLIs and shells; each sp
 | [nu-require](https://github.com/FreeCLI/nu-require) | Require Nushell as host for tailored CLIs |
 | [project-map](https://github.com/FreeCLI/project-map) | Detect stacks and classify files in a tree |
 | [open-terminal](https://github.com/FreeCLI/open-terminal) | Decoupled terminal host (scaffold) |
-| [terminal](https://github.com/FreeCLI/terminal) | Windows Terminal and console host (upstream mirror) |
+| [terminal](https://github.com/FreeCLI/terminal) | Fork of Windows Terminal with shell-host additions |
 
 ### Related projects
 
