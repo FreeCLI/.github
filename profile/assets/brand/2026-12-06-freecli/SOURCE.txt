@@ -1,0 +1,5 @@
+﻿revision: 2026-12-06-freecli
+note: FreeCLI org mark is a path-built open brace with three cyan arcs on the family navy plate. Wordmark is path-outlined Segoe UI Bold 'FreeCLI' with a cobalt underline under CLI. Plus Shell sibling marks (crescent, prompt chevron, cursor block) are included as a proposal only; they do not replace the shipped plush.svg / plush.ico in FreeCLI/plush v0.3.x.
+source_design: Cursor CLI subagent, model composer-2.5 (Opus and Sonnet were at the Pro+ usage cap). Brief at AGENT_TEMP scratch 2026-12-06/freecli-logo/BRIEF.md.
+source_repair: Wordmark letter paths from the first pass were unusable; replaced with Inkscape --export-text-to-path from Segoe UI Bold, then a lockup spacing fix. Transparent chrome mark uses navy ink (#0B1526) for light surfaces; logo-mark-on-dark.svg keeps the light glyph.
+exported: 2026-12-06T06:42:27-06:00 (America/Chicago)

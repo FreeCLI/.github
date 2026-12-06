@@ -1,0 +1,4 @@
+﻿revision: 2026-oso
+note: Pre-rename OpenShellOrg mark. Navy plate, cyan arcs, typographic {OSO} lettering and an OpenShellOrg wordmark. Archived when the FreeCLI brace+arcs revision shipped.
+source: docs/assets/brand and profile/assets as of 2026-12-06, before the FreeCLI artwork replace.
+exported: 2026-12-06 (America/Chicago)

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Plus Shell">
+  <defs>
+    <linearGradient id="plushMark_arc" x1="0" y1="12" x2="0" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#00D2FF"/>
+      <stop offset="1" stop-color="#009DD8"/>
+    </linearGradient>
+    <linearGradient id="plushMark_prompt" x1="0" y1="18" x2="0" y2="46" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F4F7FB"/>
+      <stop offset="1" stop-color="#DCE5F0"/>
+    </linearGradient>
+  </defs>
+  <path d="M18 12A31.8 31.8 0 0 0 18 52A106 106 0 0 1 18 12Z" fill="url(#plushMark_arc)"/>
+  <path d="M24 19A19.4 19.4 0 0 0 24 45A49.2 49.2 0 0 1 24 19Z" fill="#0486A8"/>
+  <path d="M30.8 19.2L41.3 29.7A3.25 3.25 0 0 1 41.3 34.3L30.8 44.8A3.25 3.25 0 0 1 26.2 40.2L34.4 32L26.2 23.8A3.25 3.25 0 0 1 30.8 19.2Z" fill="url(#plushMark_prompt)"/>
+  <rect x="43.5" y="37.8" width="10" height="8" rx="1.25" fill="#FF3131"/>
+</svg>

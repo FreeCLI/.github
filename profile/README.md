@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/logo-mark.svg" width="160" height="160" alt="FreeCLI" />
+  <img src="assets/logo-mark-plate.svg" width="160" height="160" alt="FreeCLI" />
 </p>
 
 ---

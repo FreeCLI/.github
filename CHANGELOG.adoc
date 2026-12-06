@@ -1,5 +1,11 @@
 = Changelog
 
+
+== 2026-12-06
+
+=== FreeCLI organization mark
+
+* Replaced the leftover `{OSO}` / OpenShellOrg artwork with the FreeCLI brace-and-arcs mark, path-outlined **FreeCLI** wordmark, and plate/lockup exports under `profile/assets/` (revision `brand/2026-12-06-freecli/`). The profile README uses the plate. Plus Shell sibling marks are in that revision folder only; they do not change the shipped `plush` icons.
 == 2026-12-05
 
 === Renamed for FreeCLI
