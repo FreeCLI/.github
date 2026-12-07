@@ -5,8 +5,10 @@
 
 === FreeCLI organization mark
 
+* Replaced the brace-and-arcs mark with the winged terminal (revision `brand/2026-12-06-freecli-v2/`): a terminal window with a `>_` prompt and a pair of wings. All live files in `profile/assets/` that `profile/README.md` references are the new art, including the 500 px and 256 px PNGs and the multi-size ICO. The earlier brace-and-arcs revision stays archived. Re-upload `logo-mark-256.png` as the org avatar by hand.
 * Replaced the leftover `{OSO}` / OpenShellOrg artwork with the FreeCLI brace-and-arcs mark, path-outlined **FreeCLI** wordmark, and plate/lockup exports under `profile/assets/` (revision `brand/2026-12-06-freecli/`). The profile README uses the plate. Plus Shell sibling marks are in that revision folder only; they do not change the shipped `plush` icons.
 * `profile/assets/README.md` and `profile/assets/brand/README.md` name the live files. `brand/2026-oso/` stays as the archived previous mark.
+
 == 2026-12-05
 
 === Renamed for FreeCLI

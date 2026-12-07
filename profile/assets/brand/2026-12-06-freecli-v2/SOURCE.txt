@@ -1,0 +1,6 @@
+revision: 2026-12-06-freecli-v2
+note: Terminal window with a cyan >_ prompt and a pair of three-feather wings (a CLI with wings). Flat fills, no gradients or live text. logo-mark.svg is the transparent mark for light surfaces (navy frame, darker cyan wings); logo-mark-on-dark.svg is the dark-surface variant; logo-mark-plate.svg is the navy rounded-square plate for the avatar, favicon, and profile. logo.svg is the plate plus outlined FreeCLI wordmark lockup (no tagline).
+supersedes: 2026-12-06-freecli (brace and arcs), rejected by Ryan as unreadable.
+source_design: hand-authored SVG on the Grok Bot box (cairosvg previews at 512 and 32 px); no design subagent, Opus/Sonnet were at the usage cap. Approved by Ryan 2026-12-06 (winged terminal).
+source_scratch: box /workspace/freecli-logo-v2 (gen.py, build.py)
+exported: 2026-12-06T23:57:19-06:00 (America/Chicago)
